@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>حبوبتي ❤️</title>
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;700;800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Tajawal,sans-serif;color:#ffe8f1;text-align:center;line-height:1.9;min-height:100vh;background:linear-gradient(160deg,#2a0a33,#4a0838 55%,#6d0642) fixed}
+.hide{display:none!important}
+.screen{min-height:100vh;display:flex;align-items:center;justify-content:center;padding:20px}
+main{max-width:440px;margin:auto;padding:24px 14px 50px}
+.card{width:100%;background:rgba(255,255,255,.08);border:1px solid rgba(255,190,220,.2);border-radius:20px;padding:20px 14px;margin:16px 0}
+h1{font-size:2.4rem}h2{font-size:1.2rem}small{opacity:.75;display:block}
+button,.pill{font:700 .95rem Tajawal,sans-serif;color:#fff;background:#ec3a83;border:0;border-radius:30px;padding:10px 24px;margin-top:12px}
+input{width:100%;border:0;border-radius:30px;padding:12px;margin-top:12px;text-align:center;font:1rem Tajawal,sans-serif}
+.beat{font-size:3rem;color:#ff5c9d;animation:beat 1s infinite}
+@keyframes beat{50%{transform:scale(1.25)}}
+.bar{height:6px;background:#ffffff22;border-radius:9px;overflow:hidden;margin-top:16px}
+.bar i{display:block;height:100%;background:#ff6fab;animation:load 3s linear forwards}
+@keyframes load{from{width:0}to{width:100%}}
+nav a{display:inline-block;color:#ffe8f1;text-decoration:none;background:#ffffff14;border-radius:20px;padding:3px 11px;margin:3px;font-size:.8rem}
+.grid{display:grid;gap:10px;margin-top:12px}
+.three{grid-template-columns:repeat(3,1fr)}.two{grid-template-columns:repeat(2,1fr)}
+.box{background:#ffffff12;border-radius:14px;padding:10px 6px}
+.box b{display:block;font-size:1.5rem}
+.box img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:10px;display:block}
+.letter{border-color:#ff4f97;box-shadow:0 0 22px #ff2d8355;line-height:2.2}
+.heart{position:fixed;bottom:-30px;pointer-events:none;animation:up linear forwards;z-index:5}
+@keyframes up{to{transform:translateY(-110vh);opacity:0}}
+</style>
+</head>
+<body>
+
+<div id="load" class="screen"><div class="card">
+  <div class="beat">♥</div>
+  <h2>استني يا حبوبتي ❤️</h2>
+  <small>بحضّرلك حاجة صغيرة تفرّحك...</small>
+  <div class="bar"><i></i></div>
+</div></div>
+
+<div id="login" class="screen hide"><div class="card">
+  <h2>❤️ كلمة السر يا حبوبتي 🔒</h2>
+  <small>اكتبي كلمة السر عشان تدخلي يا حبوبتي</small>
+  <input id="pass" type="password" placeholder="كلمة السر" autocapitalize="off" oninput="if(this.value.trim().toLowerCase()===PASSWORD)enter()">
+  <button onclick="enter()">دخول 💌</button>
+  <small id="err"></small>
+</div></div>
+
+<main id="site" class="hide">
+  <small>ركن صغير معمول مخصوص ليكي يا حبوبتي</small>
+  <h1>🌸 حبوبتي</h1>
+  <p>❤️ من يوم <span id="date"></span> وإنتي بقيتي حكاية لطيفة في أيامي</p>
+  <nav><a href="#count">العداد</a><a href="#album">ذكريات</a><a href="#things">حاجات بحبها</a><a href="#surprise">مفاجأة</a></nav>
+
+  <section class="card" id="count">
+    <h2>💞 بقالنا مع بعض من أول يوم</h2>
+    <div class="grid three" id="timer"></div>
+    <small>❤️ وكل ثانية فيها ذكرى حلوة</small>
+  </section>
+  <div class="pill">💖 كل سنة وانتي معايا يا حبوبتي 💖</div>
+
+  <section class="card">
+    <small>من قلبي ليكي</small>
+    <h2>مش لازم يكون في مناسبة عشان أفرّحك 💌</h2>
+    <p>عملتلك الركن ده عشان كل ما تفتحيه تلاقي حاجة تفكرك إن وجودك بيضيف لحياتي طعم ومعنى.</p>
+  </section>
+
+
+  <section id="album">
+    <h2>📸 ذكرياتنا يا حبوبتي</h2>
+    <div class="grid two">
+      <div class="box"><img src="photo1.jpg" alt="الصورة الأولى: photo1.jpg"><small>✨ انتي منوّرة حياتي بجمالك</small></div>
+      <div class="box"><img src="photo2.jpg" alt="الصورة التانية: photo2.jpg"><small>وجودك بيخلي الدنيا أحلى ❤️</small></div>
+    </div>
+  </section>
+
+  <section class="card letter">
+    <h2>❤️ يا حبوبتي</h2>
+    <p>🥺 يا حتة من قلبي، انتي مش مجرد حد بحبه، انتي بقيتي أجمل حاجة في أيامي، والضحكة اللي بتيجي على بالي من غير سبب، والراحة اللي بحس بيها مهما كان يومي صعب.<br>
+    بحب تفاصيلك الصغيرة قبل الكبيرة، وبحب كلامك وضحكتك وطريقتك. نفسي أكون الشخص اللي تحكيله كل حاجة من غير ما تخافي، ونعمل ذكريات نفتكرها ونضحك عليها بعدين.<br>
+    مش محتاج من الدنيا كتير طول ما انتي بخير ومبسوطة. بحبك يا حبوبتي حب أكبر من الكلام ❤️🫶🌍</p>
+  </section>
+
+  <section class="card" id="things">
+    <h2>🌷 حاجات حلوة فيكي يا حبوبتي</h2>
+    <small>دوسي على كل كارت وافتحي رسالة صغيرة</small>
+    <div class="grid two">
+      <div class="box" data-m="ضحكتك بتدي لليوم روح حلوة">😊<br>ضحكتك</div>
+      <div class="box" data-m="أجمل حاجة إنك على طبيعتك">✨<br>عفويتك</div>
+      <div class="box" data-m="اهتمامك البسيط بيفرق أوي">💗<br>طيبة قلبك</div>
+      <div class="box" data-m="وجودك لوحده كفاية يحلّي اليوم">🌸<br>وجودك</div>
+    </div>
+  </section>
+
+  <section class="card" id="surprise">
+    <h2>❤️ لسه في كلمة مخصوص ليكي</h2>
+    <button onclick="gift()">🎁 المفاجأة ليكي يا حبوبتي</button>
+    <p id="msg" class="hide">يا حبوبتي، يارب دايمًا تلاقي أسباب تضحكي، وأيام تطمّن قلبك، وناس تقدّر جمال روحك. خدي بالك من نفسك، وافتكري إنك تستاهلي كل حاجة حلوة ❤️🌷</p>
+  </section>
+
+  <h2>🌚❤️ خلي ضحكتك منوّرة الدنيا يا حبوبتي</h2>
+  <section class="card">
+    <small>أغنية الركن ده</small>
+    <h2>🎶 يوم ما اتقابلنا - عمرو دياب</h2>
+    <button id="play" onclick="toggle()">▶️ تشغيل الأغنية</button>
+  </section>
+</main>
+
+<audio id="song" src="song.mp3" loop></audio>
+
+<script>
+// غيّر التاريخ وكلمة السر من هنا
+const START = new Date(2024, 2, 23), PASSWORD = "love";
+const $ = id => document.getElementById(id);
+$("date").textContent = START.toLocaleDateString("en-GB");
+setTimeout(() => { $("load").classList.add("hide"); $("login").classList.remove("hide"); }, 3000);
+
+function enter() {
+  if ($("pass").value.trim().toLowerCase() !== PASSWORD) { $("err").textContent = "كلمة السر غلط، جربي تاني 🥺"; return; }
+  $("login").classList.add("hide"); $("site").classList.remove("hide");
+  $("song").play().catch(() => {});
+}
+$("song").onplay = () => $("play").textContent = "⏸️ إيقاف الأغنية";
+$("song").onpause = () => $("play").textContent = "▶️ تشغيل الأغنية";
+function toggle() { const s = $("song"); s.paused ? s.play().catch(() => alert("حط ملف الأغنية باسم song.mp3")) : s.pause(); }
+function gift() { $("msg").classList.remove("hide"); for (let i = 0; i < 30; i++) setTimeout(heart, i * 60); }
+
+function tick() {
+  const now = new Date();
+  const add = m => { const d = new Date(START); d.setDate(1); d.setMonth(d.getMonth() + m);
+    d.setDate(Math.min(START.getDate(), new Date(d.getFullYear(), d.getMonth() + 1, 0).getDate())); return d; };
+  let m = (now.getFullYear() - START.getFullYear()) * 12 + now.getMonth() - START.getMonth();
+  if (add(m) > now) m--;
+  const s = Math.floor((now - add(m)) / 1000);
+  const v = [[Math.floor(m / 12), "سنة"], [m % 12, "شهر"], [Math.floor(s / 86400), "يوم"],
+    [Math.floor(s / 3600) % 24, "ساعة"], [Math.floor(s / 60) % 60, "دقيقة"], [s % 60, "ثانية"]];
+  $("timer").innerHTML = v.map(x => `<div class="box"><b>${x[0]}</b>${x[1]}</div>`).join("");
+}
+tick(); setInterval(tick, 1000);
+
+document.querySelectorAll("[data-m]").forEach(c => {
+  const old = c.innerHTML; let open = false;
+  c.onclick = () => { open = !open; c.innerHTML = open ? c.dataset.m : old; };
+});
+
+function heart() {
+  const h = document.createElement("span");
+  h.className = "heart"; h.textContent = "❤️";
+  h.style.left = Math.random() * 95 + "%";
+  h.style.fontSize = 10 + Math.random() * 16 + "px";
+  h.style.animationDuration = 4 + Math.random() * 4 + "s";
+  document.body.appendChild(h); setTimeout(() => h.remove(), 8000);
+}
+setInterval(heart, 500);
+</script>
+</body>
+</html>
